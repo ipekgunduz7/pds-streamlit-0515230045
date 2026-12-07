@@ -1,8 +1,9 @@
 # Early Warning for Student Dropout — Streamlit Classification App
 
-**Student:** İpek Gündüz — **Student number:** 0515230045
-**Course:** Programming for Data Science — Term Project
-**Live app:** https://student-dropout-0515230045.streamlit.app
+- **Student:** İpek Gündüz
+- **Student number:** 0515230045
+- **Course:** Programming for Data Science — Term Project
+- **Live app:** https://student-dropout-0515230045.streamlit.app
 
 ## Project
 
