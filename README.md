@@ -2,7 +2,7 @@
 
 **Student:** İpek Gündüz — **Student number:** 0515230045
 **Course:** Programming for Data Science — Term Project
-**Live app:** https://YOUR-APP-NAME.streamlit.app
+**Live app:** https://student-dropout-0515230045.streamlit.app
 
 ## Project
 
